@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Your Cart - GeniusCart</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<h1>Your Shopping Cart</h1>
+<div th:if="${cart.items.size() == 0}">
+    <p>Your cart is empty.</p>
+</div>
+<div th:unless="${cart.items.size() == 0}">
+    <table>
+        <tr>
+            <th>Product</th>
+            <th>Qty</th>
+            <th>Price</th>
+        </tr>
+        <tr th:each="item : ${cart.items}">
+            <td th:text="${item.name}"></td>
+            <td th:text="${item.quantity}"></td>
+            <td th:text="${item.unitPrice}"></td>
+        </tr>
+    </table>
+    <p>Total: $<span th:text="${cart.total}"></span></p>
+</div>
+</body>
+</html>

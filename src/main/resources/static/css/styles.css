@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background: #f8f9fa;
+}
+header {
+  background: #333;
+  color: white;
+  padding: 10px;
+}
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.product-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px;
+  background: white;
+}
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+}

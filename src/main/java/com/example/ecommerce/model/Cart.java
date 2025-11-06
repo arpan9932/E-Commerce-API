@@ -1,0 +1,19 @@
+package com.example.ecommerce.model;
+
+import lombok.*;
+import org.springframework.data.annotation.Id;
+import org.springframework.data.mongodb.core.mapping.Document;
+import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.List;
+@Document("carts")
+@Data @Builder @NoArgsConstructor @AllArgsConstructor
+public class Cart {
+    @Id
+    private String id;
+    private String userId;
+    @Builder.Default
+    private List<CartItem> items = new ArrayList<>();
+    private BigDecimal total;
+    private String currency; // keep single-currency cart for simplicity
+}
